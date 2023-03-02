@@ -1,1 +1,1 @@
-Welcome to the Garbarino-ilustration-page wiki!
+Garbarino is a company focused on sell domestic appliances. In this proyect I'm trying to copy its e-commers web page in order to apply all the things that I've been learning through the last few months.
